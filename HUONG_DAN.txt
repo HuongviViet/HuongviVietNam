@@ -1,0 +1,5 @@
+HUONG VỊ VIỆT - WEBSITE CẨM NANG ĐIỆN TỬ
+
+Mở index.html bằng trình duyệt để xem website. Có thể tải toàn bộ thư mục lên hosting tĩnh (GitHub Pages, Netlify...).
+Website dùng UTF-8, bố cục responsive, nội dung 21 món lấy nguyên văn từ file Word được cung cấp; 30 câu luyện tập tự biên soạn dựa trên nội dung từ vựng và nguyên liệu. Google Maps mở tìm kiếm gần vị trí người dùng khi trình duyệt/dịch vụ hỗ trợ vị trí.
+Lưu ý: File phiếu ảnh có 38 ảnh nhúng cho 37 vị trí (vị trí 01 có 2 ảnh); website giữ lại cả hai ảnh đầu trong thư mục assets/images, sử dụng ảnh đầu làm bìa và ảnh thứ hai được bảo toàn trong bộ ảnh.
